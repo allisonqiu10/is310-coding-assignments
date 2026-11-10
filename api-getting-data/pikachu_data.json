@@ -1,0 +1,13 @@
+{
+    "name": "pikachu",
+    "id": 25,
+    "height": 4,
+    "weight": 60,
+    "abilities": [
+        "static",
+        "lightning-rod"
+    ],
+    "types": [
+        "electric"
+    ]
+}
